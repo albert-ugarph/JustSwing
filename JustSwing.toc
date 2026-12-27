@@ -1,0 +1,12 @@
+## Interface: 16001
+## Title: JustSwing
+## Notes: Lightweight player swing timers for WoW Forever.
+## Version: 0.5.1
+## SavedVariables: JustSwingDB
+
+UI\Presets.lua
+Core\Settings.lua
+Core\SwingTimer.lua
+UI\SwingBar.lua
+UI\Options.lua
+Core\Core.lua

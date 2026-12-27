@@ -1,0 +1,6 @@
+.test-runtime/
+.vscode/
+.idea/
+*.zip
+*.bak
+*.luac
